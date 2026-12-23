@@ -65,6 +65,7 @@ Each weekly issue is published as a self-contained HTML file. Open any file in a
 | October 28, 2026 | [Coach-Fredo-AI-Weekly-2026-10-28.html](./Coach-Fredo-AI-Weekly-2026-10-28.html) |
 | December 9, 2026 | [Coach-Fredo-AI-Weekly-2026-12-09.html](./Coach-Fredo-AI-Weekly-2026-12-09.html) |
 | December 16, 2026 | [Coach-Fredo-AI-Weekly-2026-12-16.html](./Coach-Fredo-AI-Weekly-2026-12-16.html) |
+| December 23, 2026 | [Coach-Fredo-AI-Weekly-2026-12-23.html](./Coach-Fredo-AI-Weekly-2026-12-23.html) |
 
 ---
 
